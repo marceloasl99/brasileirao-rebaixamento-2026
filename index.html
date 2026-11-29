@@ -1188,27 +1188,236 @@
 
     /* 8. Responsividade Sem Quebras */
     @media (max-width: 640px) {
+      header {
+        position: relative;
+        padding: 14px 12px;
+      }
+      .header-content {
+        gap: 12px;
+      }
+      .title-area {
+        width: 100%;
+        min-width: 0;
+      }
+      .title-area h1 {
+        flex-wrap: wrap;
+        gap: 6px 8px;
+        font-size: 1.15rem;
+      }
+      .header-desc {
+        font-size: 0.78rem;
+      }
+      .header-actions {
+        display: grid;
+        grid-template-columns: 44px minmax(0, 1fr);
+        width: 100%;
+        gap: 8px;
+      }
+      .header-actions .theme-toggle {
+        grid-column: 1;
+        grid-row: 1;
+        width: 44px;
+        height: 44px;
+      }
+      .header-actions #btnResetAll {
+        grid-column: 2;
+        grid-row: 1;
+        min-height: 44px;
+      }
+      .header-actions #btnRunSim {
+        grid-column: 1 / -1;
+        justify-content: center;
+        min-height: 46px;
+      }
+      .container {
+        margin-top: 12px;
+        padding: 0 10px;
+        gap: 14px;
+      }
+      .section-title {
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 4px 8px;
+        font-size: 0.82rem;
+        line-height: 1.35;
+      }
+      .risk-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+      }
+      .risk-card {
+        min-width: 0;
+        padding: 10px;
+      }
+      .risk-card-head {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 3px 8px;
+      }
+      .team-badge {
+        min-width: 0;
+        font-size: 0.78rem;
+      }
+      .current-pts {
+        font-size: 0.68rem;
+      }
+      .prob-val {
+        font-size: 1.35rem;
+      }
+      .probability-tabs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 5px;
+      }
+      .probability-tab {
+        min-width: 0;
+        min-height: 44px;
+        padding: 8px 4px;
+        font-size: 0.68rem;
+        line-height: 1.2;
+      }
+      .scoreboard-filter-bar {
+        align-items: stretch;
+        padding: 8px;
+      }
+      .filter-group {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 2px 2px 6px;
+        scrollbar-width: thin;
+      }
+      .filter-chip {
+        flex: 0 0 auto;
+        min-height: 44px;
+        padding: 6px 9px;
+      }
+      .filter-summary {
+        padding: 2px;
+      }
       .completed-matches-grid {
         grid-template-columns: 1fr;
         gap: 10px;
       }
-      .scoreboard-filter-bar {
+      .match-row {
+        align-items: stretch;
         flex-direction: column;
-        align-items: flex-start;
+        gap: 10px;
+        padding: 12px;
       }
-      .filter-group {
+      .match-teams {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        gap: 6px;
+        font-size: 0.76rem;
+      }
+      .team-item {
+        min-width: 0;
+        gap: 4px;
+      }
+      .team-item.away {
+        justify-content: flex-end;
+      }
+      .match-teams .badge-tag {
+        grid-column: 1 / -1;
+        justify-self: start;
+      }
+      .match-buttons {
         width: 100%;
+        gap: 6px;
       }
-      .filter-chip {
-        flex: 1 1 auto;
-        justify-content: center;
-        padding: 6px 8px;
+      .pred-btn {
+        flex: 1;
+        min-width: 0;
+        height: 44px;
+      }
+      .btn-clear-match {
+        min-width: 40px;
+        min-height: 40px;
+      }
+      .presets-bar {
+        padding: 12px;
+        gap: 8px;
+      }
+      .presets-bar .chip-btn {
+        width: 100%;
+        min-height: 42px;
+        text-align: left;
+      }
+      .standings-card {
+        position: static;
+      }
+      .table-head {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 10px;
+      }
+      table.league-table {
+        table-layout: fixed;
+        font-size: 0.68rem;
+      }
+      table.league-table th,
+      table.league-table td {
+        padding: 7px 3px;
+      }
+      table.league-table th {
+        font-size: 0.58rem;
+        letter-spacing: 0;
+      }
+      table.league-table th:nth-child(2) {
+        width: 32%;
+      }
+      .team-cell {
+        gap: 4px;
+        font-size: 0.67rem;
+      }
+      .team-cell .team-dot {
+        width: 7px;
+        height: 7px;
+      }
+      .prob-badge-mini {
+        font-size: 0.58rem;
+        padding: 2px;
       }
       .hud-team {
         font-size: 0.8rem;
       }
       .hud-score-digit {
         font-size: 1.15rem;
+      }
+      .hud-card-footer {
+        align-items: flex-start;
+      }
+      .impact-badge {
+        min-width: 0;
+        flex: 1;
+        flex-wrap: wrap;
+        font-size: 0.62rem;
+        line-height: 1.3;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .container {
+        padding: 0 8px;
+      }
+      .risk-grid {
+        gap: 6px;
+      }
+      .risk-card {
+        padding: 8px;
+      }
+      .team-badge {
+        font-size: 0.72rem;
+      }
+      .probability-tab {
+        font-size: 0.62rem;
+      }
+      .hud-score-display {
+        padding: 4px 8px;
+      }
+      .hud-team {
+        gap: 5px;
+        font-size: 0.72rem;
       }
     }
 
@@ -1597,9 +1806,9 @@
       <!-- Presets de Cenários -->
       <div class="presets-bar">
         <span class="presets-label">⚡ Cenários Rápidos:</span>
-        <button class="chip-btn" id="presetCorinthians">Corinthians vence Botafogo e Grêmio</button>
-        <button class="chip-btn" id="presetInter">Inter vence Vitória e Bragantino</button>
-        <button class="chip-btn" id="presetGremio">Grêmio vence Mirassol e Bahia</button>
+        <button class="chip-btn" id="presetCorinthians">Corinthians vence Grêmio</button>
+        <button class="chip-btn" id="presetInter">Inter vence Bragantino e Cruzeiro</button>
+        <button class="chip-btn" id="presetGremio">Grêmio vence Mirassol</button>
         <button class="chip-btn" id="presetHomeWins">Lógica do Mandante (Todos vencem em casa)</button>
         <button class="chip-btn" id="presetRandomRound">Gerar 1 Cenário Estatístico</button>
       </div>
@@ -2820,8 +3029,7 @@
     });
 
     document.getElementById("presetCorinthians").addEventListener("click", () => {
-      // Corinthians vence Botafogo (R35) e Grêmio (R37)
-      userPicks["R35_1"] = "1";
+      // Corinthians vence Grêmio (R37)
       userPicks["R37_4"] = "1";
       runClientMonteCarlo(15000);
     });
@@ -2829,13 +3037,12 @@
     document.getElementById("presetInter").addEventListener("click", () => {
       // Inter vence Bragantino (R37) e Cruzeiro (R38)
       userPicks["R37_7"] = "1";
-      userPicks["R38_2"] = "1";
+      userPicks["R38_2"] = "2";
       runClientMonteCarlo(15000);
     });
 
     document.getElementById("presetGremio").addEventListener("click", () => {
-      // Grêmio vence Bahia (R35) e Mirassol (R38)
-      userPicks["R35_5"] = "1";
+      // Grêmio vence Mirassol (R38)
       userPicks["R38_4"] = "1";
       runClientMonteCarlo(15000);
     });
