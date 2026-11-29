@@ -1511,17 +1511,17 @@
       <div class="title-area">
         <h1 itemprop="name">
           <span>Brasileirão 2026 — Simulador de Reta Final</span>
-          <span class="badge-live">Atualizado · 24/11/2026</span>
+          <span class="badge-live">Atualizado · 29/11/2026</span>
         </h1>
         <p class="header-desc" itemprop="description">
-          Modelo Estocástico Monte Carlo · 20 jogos restantes · Chapecoense matematicamente rebaixada e Z4 em ebulição
+          Modelo Estocástico Monte Carlo · 16 jogos restantes · Chapecoense matematicamente rebaixada e Z4 em ebulição
         </p>
       </div>
       <div class="header-actions">
         <button class="btn-secondary theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema claro/escuro">
           <span id="themeIcon" aria-hidden="true">☾</span>
         </button>
-        <button class="btn-secondary" id="btnResetAll" title="Restaurar classificação atual após 24/11/2026">
+        <button class="btn-secondary" id="btnResetAll" title="Restaurar classificação atual após 29/11/2026">
           ↺ Zerar Palpites
         </button>
         <button class="btn-primary" id="btnRunSim">
@@ -1560,8 +1560,8 @@
 
       <!-- Placares Encerrados -->
       <div class="section-title">
-        <span>Placares Encerrados — até 24/11</span>
-        <span style="font-size:0.75rem; text-transform:none; color:#10b981;" id="completedCount">31 jogos concluídos</span>
+        <span>Placares Encerrados — até 28/11</span>
+        <span style="font-size:0.75rem; text-transform:none; color:#10b981;" id="completedCount">35 jogos concluídos</span>
       </div>
 
       <!-- Barra de Filtros Segmentada (HUD Tabs) -->
@@ -1569,26 +1569,26 @@
         <div class="filter-group" role="tablist">
           <button class="filter-chip active" role="tab" aria-selected="true" data-filter="all">
             <span class="chip-label">Todos</span>
-            <span class="chip-badge">31</span>
+            <span class="chip-badge">35</span>
           </button>
           <button class="filter-chip" role="tab" aria-selected="false" data-filter="z4">
             <span class="chip-dot dot-danger"></span>
             <span class="chip-label">Luta no Z4</span>
-            <span class="chip-badge">18</span>
+            <span class="chip-badge">28</span>
           </button>
           <button class="filter-chip" role="tab" aria-selected="false" data-filter="g4">
             <span class="chip-dot dot-gold"></span>
             <span class="chip-label">G4 / Título</span>
-            <span class="chip-badge">11</span>
+            <span class="chip-badge">17</span>
           </button>
           <button class="filter-chip" role="tab" aria-selected="false" data-filter="epic">
             <span class="chip-label">⚡ Goleadas & Viradas</span>
-            <span class="chip-badge">6</span>
+            <span class="chip-badge">8</span>
           </button>
         </div>
         <div class="filter-summary">
           <span class="status-indicator-live"></span>
-          <span>31 jogos encerrados</span>
+          <span>35 jogos encerrados</span>
         </div>
       </nav>
 
@@ -1606,8 +1606,8 @@
 
       <!-- Grade de Jogos por Rodada -->
       <div class="section-title">
-        <span>Confrontos Restantes (20 Jogos — R36 a R38)</span>
-        <span style="font-size:0.75rem; text-transform:none; color:var(--accent);" id="matchesCount">20 jogos</span>
+        <span>Confrontos Restantes (16 Jogos — R36 a R38)</span>
+        <span style="font-size:0.75rem; text-transform:none; color:var(--accent);" id="matchesCount">16 jogos</span>
       </div>
 
       <div id="roundsList"></div>
@@ -1682,7 +1682,7 @@
           <h2>Tabela em Tempo Real</h2>
           <div class="table-cutoff-badge" id="simModeBadge">Classificação (14/11)</div>
         </div>
-        <table class="league-table" aria-label="Tabela de classificação do Brasileirão 2026 - Atualizada em 24/11/2026">
+        <table class="league-table" aria-label="Tabela de classificação do Brasileirão 2026 - Atualizada em 29/11/2026">
           <thead>
             <tr>
               <th scope="row">#</th>
@@ -1712,12 +1712,12 @@
       <strong>Simulador de Rebaixamento Brasileirão 2026</strong> · Modelo Estocástico de Probabilidades Monte Carlo
     </div>
     <div>
-      Atualizado em 24/11/2026 · Dados de referência: CBF e UFMG · <a href="https://github.com/marceloasl99/brasileirao-rebaixamento-2026" target="_blank" rel="noopener noreferrer">Repositório no GitHub</a>
+      Atualizado em 29/11/2026 · Dados de referência: CBF · <a href="https://github.com/marceloasl99/brasileirao-rebaixamento-2026" target="_blank" rel="noopener noreferrer">Repositório no GitHub</a>
     </div>
   </footer>
 
   <script>
-    // --- 1. Dados Oficiais e Parâmetros Calibrados (Atualizado em 24/11/2026) ---
+    // --- 1. Dados Oficiais e Parâmetros Calibrados (Atualizado em 29/11/2026) ---
     const RAW_TEAMS = [
       { name: "Flamengo", short: "FLA", color: "#cc0000", pts: 80, g: 36, w: 24, d: 8, l: 4, gf: 74, gc: 31, baselineRisk: 0.0, att: 0.315, def: 0.295 },
       { name: "Palmeiras", short: "PAL", color: "#006437", pts: 74, g: 37, w: 21, d: 11, l: 5, gf: 64, gc: 29, baselineRisk: 0.0, att: 0.210, def: 0.405 },
@@ -1741,8 +1741,51 @@
       { name: "Chapecoense", short: "CHA", color: "#16a34a", pts: 24, g: 37, w: 5, d: 9, l: 23, gf: 37, gc: 74, baselineRisk: 100.0, att: -0.320, def: -0.460 }
     ];
 
-    // Placares encerrados até 24/11/2026 (dados CBF e resultados confirmados)
+    // Placares encerrados até 28/11/2026 (dados CBF e resultados confirmados)
     const COMPLETED_MATCHES_34R = [
+      {
+        id: "M37_2", round: "37ª Rodada", date: "28/11",
+        stadium: "Estádio Nilton Santos · Rio de Janeiro (RJ)",
+        home: "Botafogo", away: "Bahia", scoreHome: 1, scoreAway: 2,
+        category: "z4 g4 epic", impactClass: "impact-relegation",
+        impactBadge: { type: "triumph", icon: "⚡", text: "Bahia vence fora e chega a 57 pts" },
+        scorersHome: [{ name: "Alex Telles (p)", time: "62'" }],
+        scorersAway: [
+          { name: "Rodrigo Nestor", time: "7'" },
+          { name: "Michel Araújo", time: "85'" }
+        ]
+      },
+      {
+        id: "M37_6", round: "37ª Rodada", date: "27/11",
+        stadium: "Maracanã · Rio de Janeiro (RJ)",
+        home: "Fluminense", away: "Cruzeiro", scoreHome: 0, scoreAway: 1,
+        category: "g4", impactClass: "impact-top",
+        impactBadge: { type: "triumph", icon: "📈", text: "Cruzeiro vence e chega a 69 pts" },
+        scorersHome: [],
+        scorersAway: [{ name: "Kaio Jorge", time: "3'" }]
+      },
+      {
+        id: "M37_9", round: "37ª Rodada", date: "26/11",
+        stadium: "Morumbis · São Paulo (SP)",
+        home: "São Paulo", away: "Remo", scoreHome: 3, scoreAway: 1,
+        category: "z4", impactClass: "impact-relegation",
+        impactBadge: { type: "triumph", icon: "📈", text: "São Paulo vence e chega a 48 pts" },
+        scorersHome: [
+          { name: "Jonathan Calleri", time: "39'" },
+          { name: "Ryan Francisco", time: "87'" },
+          { name: "Jonathan Calleri", time: "90+5'" }
+        ],
+        scorersAway: [{ name: "Gabriel Poveda", time: "55'" }]
+      },
+      {
+        id: "M36_14", round: "36ª Rodada", date: "25/11",
+        stadium: "Arena MRV · Belo Horizonte (MG)",
+        home: "Atlético-MG", away: "Corinthians", scoreHome: 1, scoreAway: 1,
+        category: "z4 g4", impactClass: "impact-relegation",
+        impactBadge: { type: "climax", icon: "⚖️", text: "Empate deixa Corinthians com 41 pts" },
+        scorersHome: [{ name: "Thiago Borbas", time: "66'" }],
+        scorersAway: [{ name: "Kaio", time: "70'" }]
+      },
       {
         id: "M37_3", round: "37ª Rodada", date: "24/11",
         stadium: "Arena Condá · Chapecó (SC)",
@@ -2157,16 +2200,12 @@
 
     const FIXTURES_LIST = [
       // R36 pendentes
-      { id: "R36_4", round: "36ª Rodada", home: "Atlético-MG", away: "Corinthians", date: "25/11", direct: true, label: "Confronto Direto" },
       // R37
       { id: "R37_1", round: "37ª Rodada", home: "Atlético-MG", away: "Vasco", date: "29/11", direct: false },
-      { id: "R37_2", round: "37ª Rodada", home: "Botafogo", away: "Bahia", date: "29/11", direct: false },
       { id: "R37_4", round: "37ª Rodada", home: "Corinthians", away: "Grêmio", date: "29/11", direct: true, label: "Super Decisão" },
       { id: "R37_5", round: "37ª Rodada", home: "Coritiba", away: "Flamengo", date: "29/11", direct: false },
-      { id: "R37_6", round: "37ª Rodada", home: "Fluminense", away: "Cruzeiro", date: "29/11", direct: false },
       { id: "R37_7", round: "37ª Rodada", home: "Internacional", away: "Bragantino", date: "29/11", direct: false },
       { id: "R37_8", round: "37ª Rodada", home: "Mirassol", away: "Athletico-PR", date: "29/11", direct: false },
-      { id: "R37_9", round: "37ª Rodada", home: "São Paulo", away: "Remo", date: "29/11", direct: false },
       { id: "R37_10", round: "37ª Rodada", home: "Vitória", away: "Santos", date: "29/11", direct: false },
       // R38
       { id: "R38_1", round: "38ª Rodada", home: "Athletico-PR", away: "São Paulo", date: "02/12", direct: false },
@@ -2350,7 +2389,7 @@
       const totalPicks = Object.values(userPicks).filter(Boolean).length;
       const badge = document.getElementById("simModeBadge");
       if (totalPicks === 0) {
-        badge.textContent = "Classificação (24/11)";
+        badge.textContent = "Classificação (29/11)";
         badge.style.color = "var(--accent)";
       } else {
         badge.textContent = `${totalPicks} palpite(s) fixado(s)`;
