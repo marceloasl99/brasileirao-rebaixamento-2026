@@ -1,7 +1,7 @@
 # Simulador de Rebaixamento — Brasileirão 2026
 
 ![Brasileirão 2026](https://img.shields.io/badge/Brasileir%C3%A3o-2026-green?style=for-the-badge)
-![Dados até 28/11/2026](https://img.shields.io/badge/Dados-28%2F11%2F2026-blue?style=for-the-badge)
+![Dados até 29/11/2026](https://img.shields.io/badge/Dados-29%2F11%2F2026-blue?style=for-the-badge)
 ![Simulação Monte Carlo](https://img.shields.io/badge/Monte%20Carlo-20.000%20cen%C3%A1rios-orange?style=for-the-badge)
 ![GitHub Pages](https://img.shields.io/badge/Publica%C3%A7%C3%A3o-GitHub%20Pages-brightgreen?style=for-the-badge&logo=github)
 
@@ -32,7 +32,7 @@ O site é uma página única e autocontida: a interface, os estilos, os dados us
 
 ## Situação dos jogos
 
-O conjunto de dados registrado nesta versão vai até **28/11/2026**. A 36ª rodada está completa; quatro partidas da 37ª rodada foram concluídas. O simulador apresenta **16 partidas ainda abertas para palpites**: seis da 37ª rodada e dez da 38ª.
+O conjunto de resultados registrado nesta versão vai até **29/11/2026**. As rodadas 36 e 37 estão completas. O simulador apresenta **10 partidas ainda abertas para palpites**, todas da 38ª rodada.
 
 ### Resultados da 36ª rodada
 
@@ -49,7 +49,7 @@ O conjunto de dados registrado nesta versão vai até **28/11/2026**. A 36ª rod
 | 23/11 | Santos | 0 x 2 | Grêmio |
 | 25/11 | Atlético-MG | 1 x 1 | Corinthians |
 
-### Resultados concluídos da 37ª rodada
+### Resultados da 37ª rodada
 
 | Data | Mandante | Placar | Visitante |
 | :---: | :--- | :---: | :--- |
@@ -57,17 +57,17 @@ O conjunto de dados registrado nesta versão vai até **28/11/2026**. A 36ª rod
 | 26/11 | São Paulo | 3 x 1 | Remo |
 | 27/11 | Fluminense | 0 x 1 | Cruzeiro |
 | 28/11 | Botafogo | 1 x 2 | Bahia |
+| 29/11 | Atlético-MG | 0 x 2 | Vasco |
+| 29/11 | Corinthians | 3 x 1 | Grêmio |
+| 29/11 | Coritiba | 2 x 2 | Flamengo |
+| 29/11 | Internacional | 1 x 0 | Bragantino |
+| 29/11 | Mirassol | 3 x 0 | Athletico-PR |
+| 29/11 | Vitória | 2 x 3 | Santos |
 
 ### Jogos abertos na aplicação
 
 | Rodada | Data | Mandante | Visitante |
 | :---: | :---: | :--- | :--- |
-| 37ª | 29/11 | Atlético-MG | Vasco |
-| 37ª | 29/11 | Corinthians | Grêmio |
-| 37ª | 29/11 | Coritiba | Flamengo |
-| 37ª | 29/11 | Internacional | Bragantino |
-| 37ª | 29/11 | Mirassol | Athletico-PR |
-| 37ª | 29/11 | Vitória | Santos |
 | 38ª | 02/12 | Athletico-PR | São Paulo |
 | 38ª | 02/12 | Cruzeiro | Internacional |
 | 38ª | 02/12 | Flamengo | Chapecoense |
@@ -79,7 +79,7 @@ O conjunto de dados registrado nesta versão vai até **28/11/2026**. A 36ª rod
 | 38ª | 02/12 | Vasco | Vitória |
 | 38ª | 02/12 | Bahia | Atlético-MG |
 
-O painel de placares encerrados exibe **35 jogos selecionados** das rodadas finais e de rodadas anteriores. Esse painel é um arquivo visual com filtros e detalhes dos gols; não é uma lista completa de todas as partidas da temporada.
+O painel de placares encerrados exibe **41 jogos selecionados** das rodadas finais e de rodadas anteriores. Esse painel é um arquivo visual com filtros e detalhes dos gols; não é uma lista completa de todas as partidas da temporada.
 
 ## O que a aplicação oferece
 
@@ -215,4 +215,6 @@ O endereço publicado é [marceloasl99.github.io/brasileirao-rebaixamento-2026](
 
 - [Tabela e calendário do Campeonato Brasileiro Série A 2026 — CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026)
 - [Resultados do Brasileirão — ESPN](https://www.espn.com.br/futebol/resultados/)
+- [Resultados do Brasileirão em 29/11/2026 — ESPN](https://www.espn.com.br/futebol/resultados/_/data/20261129)
+- [Resultados do Brasileirão Série A 2026 — VAVEL](https://www.vavel.com/br/data/brasileirao-serie-a/resultados/)
 - [Resultados da 37ª rodada — ge](https://ge.globo.com/sp/futebol/brasileirao-serie-a/)

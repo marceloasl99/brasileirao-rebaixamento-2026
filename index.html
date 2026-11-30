@@ -12,7 +12,7 @@
   <title>Simulador de Rebaixamento Brasileirão 2026 | Probabilidades Z4 e Monte Carlo</title>
   
   <!-- SEO Essencial -->
-  <meta name="description" content="Simulador interativo de rebaixamento do Brasileirão 2026, atualizado após jogos de 28/11. 20.000 simulações Monte Carlo e tabela atualizada.">
+  <meta name="description" content="Simulador interativo de rebaixamento do Brasileirão 2026, atualizado após jogos de 29/11. 20.000 simulações Monte Carlo e tabela atualizada.">
   <meta name="keywords" content="simulador brasileirao 2026, rebaixamento brasileirao 2026, z4 brasileirao 2026, chances de rebaixamento, monte carlo brasileirao, corinthians rebaixamento, gremio rebaixamento, inter rebaixamento, serie a 2026">
   <meta name="author" content="Marcelo Leite">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -29,7 +29,7 @@
   <meta property="og:url" content="https://marceloasl99.github.io/brasileirao-rebaixamento-2026/">
   <meta property="og:site_name" content="Simulador Brasileirão 2026">
   <meta property="og:title" content="Simulador de Rebaixamento Brasileirão 2026 | Probabilidades Z4">
-  <meta property="og:description" content="Simule a reta final do Brasileirão 2026 com 20.000 cenários estocásticos Monte Carlo. Acompanhe a luta contra o Z4, palpites nos 16 jogos restantes e tabela atualizada.">
+  <meta property="og:description" content="Simule a reta final do Brasileirão 2026 com 20.000 cenários estocásticos Monte Carlo. Acompanhe a luta contra o Z4, palpites nos 10 jogos restantes e tabela atualizada.">
   <meta property="og:image" content="https://marceloasl99.github.io/brasileirao-rebaixamento-2026/og-image.svg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -1723,7 +1723,7 @@
           <span class="badge-live">Atualizado · 29/11/2026</span>
         </h1>
         <p class="header-desc" itemprop="description">
-          Modelo Estocástico Monte Carlo · 16 jogos restantes · Chapecoense matematicamente rebaixada e Z4 em ebulição
+          Modelo Estocástico Monte Carlo · 10 jogos restantes · Chapecoense matematicamente rebaixada e Z4 em ebulição
         </p>
       </div>
       <div class="header-actions">
@@ -1769,8 +1769,8 @@
 
       <!-- Placares Encerrados -->
       <div class="section-title">
-        <span>Placares Encerrados — até 28/11</span>
-        <span style="font-size:0.75rem; text-transform:none; color:#10b981;" id="completedCount">35 jogos concluídos</span>
+        <span>Placares Encerrados — até 29/11</span>
+        <span style="font-size:0.75rem; text-transform:none; color:#10b981;" id="completedCount">41 jogos concluídos</span>
       </div>
 
       <!-- Barra de Filtros Segmentada (HUD Tabs) -->
@@ -1778,17 +1778,17 @@
         <div class="filter-group" role="tablist">
           <button class="filter-chip active" role="tab" aria-selected="true" data-filter="all">
             <span class="chip-label">Todos</span>
-            <span class="chip-badge">35</span>
+            <span class="chip-badge">41</span>
           </button>
           <button class="filter-chip" role="tab" aria-selected="false" data-filter="z4">
             <span class="chip-dot dot-danger"></span>
             <span class="chip-label">Luta no Z4</span>
-            <span class="chip-badge">28</span>
+            <span class="chip-badge">34</span>
           </button>
           <button class="filter-chip" role="tab" aria-selected="false" data-filter="g4">
             <span class="chip-dot dot-gold"></span>
             <span class="chip-label">G4 / Título</span>
-            <span class="chip-badge">17</span>
+            <span class="chip-badge">20</span>
           </button>
           <button class="filter-chip" role="tab" aria-selected="false" data-filter="epic">
             <span class="chip-label">⚡ Goleadas & Viradas</span>
@@ -1797,7 +1797,7 @@
         </div>
         <div class="filter-summary">
           <span class="status-indicator-live"></span>
-          <span>35 jogos encerrados</span>
+          <span>41 jogos encerrados</span>
         </div>
       </nav>
 
@@ -1815,8 +1815,8 @@
 
       <!-- Grade de Jogos por Rodada -->
       <div class="section-title">
-        <span>Confrontos Restantes (16 Jogos — R36 a R38)</span>
-        <span style="font-size:0.75rem; text-transform:none; color:var(--accent);" id="matchesCount">16 jogos</span>
+        <span>Confrontos Restantes (10 Jogos — R38)</span>
+        <span style="font-size:0.75rem; text-transform:none; color:var(--accent);" id="matchesCount">10 jogos</span>
       </div>
 
       <div id="roundsList"></div>
@@ -1829,7 +1829,7 @@
             <details class="faq-item" open>
               <summary class="faq-summary">Qual a pontuação de corte projetada para escapar do Z4?</summary>
               <div class="faq-answer">
-                Com os resultados até 28/11, a linha de corte estatística para escapar do rebaixamento segue projetada entre <strong>42 e 43 pontos</strong>. Essa estimativa pode mudar com os 16 jogos restantes.
+                A linha de corte estatística configurada para escapar do rebaixamento está entre <strong>42 e 43 pontos</strong>. Essa estimativa pode mudar com os 10 jogos restantes.
               </div>
             </details>
 
@@ -1950,8 +1950,56 @@
       { name: "Chapecoense", short: "CHA", color: "#16a34a", pts: 24, g: 37, w: 5, d: 9, l: 23, gf: 37, gc: 74, baselineRisk: 100.0, att: -0.320, def: -0.460 }
     ];
 
-    // Placares encerrados até 28/11/2026 (dados CBF e resultados confirmados)
+    // Placares encerrados até 29/11/2026 (resultados confirmados)
     const COMPLETED_MATCHES_34R = [
+      {
+        id: "M37_1", round: "37ª Rodada", date: "29/11",
+        stadium: "Arena MRV · Belo Horizonte (MG)",
+        home: "Atlético-MG", away: "Vasco", scoreHome: 0, scoreAway: 2,
+        category: "z4", impactClass: "",
+        impactBadge: { type: "climax", icon: "🏁", text: "Resultado confirmado" },
+        scorersHome: [], scorersAway: []
+      },
+      {
+        id: "M37_4", round: "37ª Rodada", date: "29/11",
+        stadium: "Neo Química Arena · São Paulo (SP)",
+        home: "Corinthians", away: "Grêmio", scoreHome: 3, scoreAway: 1,
+        category: "z4", impactClass: "",
+        impactBadge: { type: "climax", icon: "🏁", text: "Resultado confirmado" },
+        scorersHome: [], scorersAway: []
+      },
+      {
+        id: "M37_5", round: "37ª Rodada", date: "29/11",
+        stadium: "Estádio Couto Pereira · Curitiba (PR)",
+        home: "Coritiba", away: "Flamengo", scoreHome: 2, scoreAway: 2,
+        category: "z4 g4", impactClass: "",
+        impactBadge: { type: "climax", icon: "🏁", text: "Resultado confirmado" },
+        scorersHome: [], scorersAway: []
+      },
+      {
+        id: "M37_7", round: "37ª Rodada", date: "29/11",
+        stadium: "Beira-Rio · Porto Alegre (RS)",
+        home: "Internacional", away: "Bragantino", scoreHome: 1, scoreAway: 0,
+        category: "z4 g4", impactClass: "",
+        impactBadge: { type: "climax", icon: "🏁", text: "Resultado confirmado" },
+        scorersHome: [], scorersAway: []
+      },
+      {
+        id: "M37_8", round: "37ª Rodada", date: "29/11",
+        stadium: "Estádio José Maria de Campos Maia · Mirassol (SP)",
+        home: "Mirassol", away: "Athletico-PR", scoreHome: 3, scoreAway: 0,
+        category: "z4 g4", impactClass: "",
+        impactBadge: { type: "climax", icon: "🏁", text: "Resultado confirmado" },
+        scorersHome: [], scorersAway: []
+      },
+      {
+        id: "M37_10", round: "37ª Rodada", date: "29/11",
+        stadium: "Barradão · Salvador (BA)",
+        home: "Vitória", away: "Santos", scoreHome: 2, scoreAway: 3,
+        category: "z4", impactClass: "",
+        impactBadge: { type: "climax", icon: "🏁", text: "Resultado confirmado" },
+        scorersHome: [], scorersAway: []
+      },
       {
         id: "M37_2", round: "37ª Rodada", date: "28/11",
         stadium: "Estádio Nilton Santos · Rio de Janeiro (RJ)",
@@ -2408,14 +2456,7 @@
     ];
 
     const FIXTURES_LIST = [
-      // R37
-      { id: "R37_1", round: "37ª Rodada", home: "Atlético-MG", away: "Vasco", date: "29/11", direct: false },
-      { id: "R37_4", round: "37ª Rodada", home: "Corinthians", away: "Grêmio", date: "29/11", direct: true, label: "Super Decisão" },
-      { id: "R37_5", round: "37ª Rodada", home: "Coritiba", away: "Flamengo", date: "29/11", direct: false },
-      { id: "R37_7", round: "37ª Rodada", home: "Internacional", away: "Bragantino", date: "29/11", direct: false },
-      { id: "R37_8", round: "37ª Rodada", home: "Mirassol", away: "Athletico-PR", date: "29/11", direct: false },
-      { id: "R37_10", round: "37ª Rodada", home: "Vitória", away: "Santos", date: "29/11", direct: false },
-      // R38
+      // Jogos restantes da R38
       { id: "R38_1", round: "38ª Rodada", home: "Athletico-PR", away: "São Paulo", date: "02/12", direct: false },
       { id: "R38_2", round: "38ª Rodada", home: "Cruzeiro", away: "Internacional", date: "02/12", direct: false },
       { id: "R38_3", round: "38ª Rodada", home: "Flamengo", away: "Chapecoense", date: "02/12", direct: false },
